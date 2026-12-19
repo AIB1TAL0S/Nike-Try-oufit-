@@ -1,20 +1,7 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <title>Try the Look — Runway</title>
-  <meta name="description" content="Six looks, styled head to toe. Explore the runway, isolate a look, and tap a pin to see the piece.">
-  <meta property="og:title" content="Try the Look — Runway">
-  <meta property="og:description" content="Six looks, styled head to toe. Explore the runway, isolate a look, and tap a pin to see the piece.">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" as="image" href="https://reel-ref-try-the-look.vercel.app/assets/model-1-640.webp" fetchpriority="high">
-  <link rel="stylesheet" href="/runway.css">
-</head>
-<body>
-  <header class="site-header shopify-section-group-header-group">
+// Runway markup, ported verbatim from the original static index.html.
+// Kept as raw HTML: 18 <script type="application/json"> variant blocks must reach the
+// DOM byte-for-byte (runway.js parses them with JSON.parse), and React would re-serialize them.
+const runwayMarkup = `  <header class="site-header shopify-section-group-header-group">
     <a href="./" class="brand" aria-label="Runway home">
       <img src="https://reel-ref-try-the-look.vercel.app/assets/nike-logo.svg" width="68" height="24" alt="Nike">
     </a>
@@ -1220,8 +1207,6 @@
     <button id="export-bag" type="button">Download outfit shortlist</button>
   </dialog>
 
-  <div id="bag-status" role="status" aria-live="polite"></div>
+  <div id="bag-status" role="status" aria-live="polite"></div>`;
 
-  <script defer src="/runway.js"></script>
-</body>
-</html>
+export default runwayMarkup;
